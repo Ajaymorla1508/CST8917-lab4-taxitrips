@@ -1,0 +1,33 @@
+POST http://localhost:7071/api/analyze_trip
+Content-Type: application/json
+
+[
+  
+    # 1. ✅ Non-interesting trip
+    {
+        "vendorID": "V001",
+        "tripDistance": 2.5,
+        "passengerCount": 1,
+        "paymentType": "1"  # Credit card
+    },
+    
+    # 2. 🚨 Suspicious activity (cash + short distance)
+    {
+        "vendorID": "V123",
+        "tripDistance": 0.5,
+        "passengerCount": 2,
+        "paymentType": "2"  # Cash
+    },
+
+    # 3. ⚠️ Interesting trip (group ride + long distance)
+    {
+        "vendorID": "V999",
+        "tripDistance": 12.3,
+        "passengerCount": 6,
+        "paymentType": "1"  # Credit card
+    }
+
+]
+
+
+
