@@ -142,6 +142,6 @@ Use Azure Functions extension → Deploy to Function App.
 
 ## Youtube Video Demo
 
-[Watch the 5-minute demo on YouTube](https://www.youtube.com/watch?v=QrMHR35nZAk)
+[Watch the 5-minute demo on YouTube](https://www.youtube.com/watch?v=jBShokBQqDw)
 
 ---
